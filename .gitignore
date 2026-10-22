@@ -1,6 +1,7 @@
 # Raw data (see data/README.md)
 data/*
 !data/README.md
+!data/split_indices.csv
 
 # Python / Jupyter
 __pycache__/
