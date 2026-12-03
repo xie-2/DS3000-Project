@@ -1,0 +1,4 @@
+Model,Additional trials,Previous trial,Previous best AUC,Best fine trial,Fine search best AUC,Selected trial,Selected search,Selected AUC,AUC improvement,New configuration selected,Selected setting
+Random forest,34,T079,0.8087064526037077,F021,0.8085371841349486,T079,Expanded,0.8087064526037077,0.0,False,"max_depth=None, min_samples_leaf=10, n_estimators=100, max_features=sqrt"
+XGBoost,25,T113,0.812850727630219,F043,0.8121007898447886,T113,Expanded,0.812850727630219,0.0,False,"max_depth=2, n_estimators=200, learning_rate=0.1, reg_lambda=5, subsample=0.8"
+Logistic regression,10,B003,0.8121680488389977,F063,0.8121646858892873,B003,Stage 1,0.8121680488389977,0.0,False,C=0.1

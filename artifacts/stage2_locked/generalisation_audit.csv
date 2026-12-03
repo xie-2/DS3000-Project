@@ -1,0 +1,8 @@
+Model,Trials,Trial,Search,Setting,Train AUC,Val AUC,AUC gap
+Logistic regression,16,B003,Stage 1,C=0.1,0.803870080620757,0.8121680488389977,-0.008297968218240692
+SVM (RBF),3,B008,Stage 1,C=1,0.8514168637641498,0.8076908417911519,0.04372602197299791
+KNN,8,B015,Stage 1,n_neighbors=151,0.7956455389885193,0.8033845846869206,-0.007739045698401337
+Decision tree,36,T023,Expanded,"max_depth=8, min_samples_leaf=20, criterion=gini",0.8334429947196701,0.7781237879368752,0.055319206782794894
+Random forest,88,T079,Expanded,"max_depth=None, min_samples_leaf=10, n_estimators=100, max_features=sqrt",0.9028446250896025,0.8087064526037077,0.09413817248589484
+XGBoost,97,T113,Expanded,"max_depth=2, n_estimators=200, learning_rate=0.1, reg_lambda=5, subsample=0.8",0.8322187646778866,0.812850727630219,0.01936803704766754
+MLP,48,T171,Expanded,"hidden_layer_sizes=(16,), alpha=0.01, learning_rate_init=0.0005, batch_size=64",0.8114281752831589,0.811461829399803,-3.365411664413287e-05
