@@ -1,0 +1,3 @@
+Metric,Estimate,95% lower,95% upper,Method
+ROC AUC,0.8108912489322635,0.7913909608395716,0.8298410221573547,2000 paired class-stratified bootstrap resamples (Table 16A)
+Bad recall,0.7409766454352441,0.7120610964436968,0.7679347799963802,Wilson confidence interval

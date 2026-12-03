@@ -12,7 +12,7 @@ All models share one frozen 60/20/20 split, the same preprocessing (special-code
 
 | Path | Contents |
 |---|---|
-| `DS3000_Project_Group04.ipynb` | The executed project notebook: every figure and table (Figures 1–16, Tables 1–19) |
+| `DS3000_Project_Group04.ipynb` | The executed project notebook: every figure and table (Figures 1–16, Tables 1–20) |
 | `artifacts/stage2_locked/` | Saved fitted pipelines (`finalist.pkl.gz`, `all_models.pkl.gz`), metadata, HPO logs, validation scores, ablation |
 | `artifacts/stage3_final/` | Cached test predictions and every Stage 3 table as CSV |
 | `smoke_test.py` | Reloads the saved models and reproduces the cached validation and test scores, without training |

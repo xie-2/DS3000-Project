@@ -1,0 +1,37 @@
+{
+  "project": "DS3000 Group 04 HELOC",
+  "stage": 3,
+  "frozen_split_sha256": "2949792e57e9e128080e2dd833848bddc0884eee5ea30e07e9b96b49c2840213",
+  "dataset_md5": "c77d0c9ea34bcba6574629b99355a125",
+  "selected_finalist": "Logistic regression",
+  "selected_trial": "B003",
+  "test_rows": 1889,
+  "models_compared": [
+    "XGBoost",
+    "Logistic regression",
+    "MLP",
+    "Random forest",
+    "SVM (RBF)",
+    "KNN",
+    "Decision tree",
+    "Majority dummy"
+  ],
+  "test_auc": 0.8108912489322635,
+  "stage3_outputs": {
+    "final_test_comparison.csv": "0350d09ccb6b117ae0857244eb7b5266b98f069435fd69142d48a5bc6a8858d5",
+    "test_predictions.csv": "249531d1bc17542037e95a411a4d4341841126338cecd10b63e2c6d2f824f780",
+    "cluster_profiles.csv": "30c7e4135693e4441b569d2dfa7a96ff8fb09cb4d1430adaa4742de76031402e",
+    "failure_regimes.csv": "cdee37c6a8a7360096f8b641a9637b4cb7ad2bfa87fb42ef95d2afa55b56db84",
+    "robustness_summary.csv": "23a28576c7ca4a2dbb4884fd91eefcf0723b19c5bca885765a68c649e2683dae",
+    "finalist_uncertainty.csv": "e57763cdc98f9b6fc561f98c26de497fa235228681bb933f36a9ea8d2413aa8a",
+    "failure_regimes_recall_intervals.csv": "dc094798d9a6ce6ee31fea3f216e0129b6a097dae50e2a7096794e6619889e96"
+  },
+  "checkpoint_files": {
+    "finalist.pkl.gz": "bc5eeeee2681bd039ad4008071b2de41214ac3160b500b27219f2d04e56b0f91",
+    "all_models.pkl.gz": "3ed89eec5d03be5d11c09e57911fc51dcb4f2182c1c2596cf442b630a0a0d063",
+    "metadata.json": "61773a3cfea97acb7b708721fcad13e02a11052c75c49d2b95e6a17d56d2129d",
+    "split_indices.csv": "2949792e57e9e128080e2dd833848bddc0884eee5ea30e07e9b96b49c2840213"
+  },
+  "github_commit_at_run_time": "7666b7a730e44d3d9e1e15b81304eb31aa697f34",
+  "note": "The models were evaluated on test once in Section 3.1. Later analyses reuse cached predictions."
+}
